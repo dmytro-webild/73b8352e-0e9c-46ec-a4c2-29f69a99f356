@@ -30,26 +30,11 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarStyleFullscreen
       navItems={[
-        {
-          name: "Tổng quan",
-          id: "#hero",
-        },
-        {
-          name: "Giới thiệu",
-          id: "#about",
-        },
-        {
-          name: "Tiện nghi",
-          id: "#features",
-        },
-        {
-          name: "Đánh giá",
-          id: "#testimonials",
-        },
-        {
-          name: "Liên hệ",
-          id: "#contact",
-        },
+        { name: "Tổng quan", id: "#hero" },
+        { name: "Giới thiệu", id: "#about" },
+        { name: "Tiện nghi", id: "#features" },
+        { name: "Đánh giá", id: "#testimonials" },
+        { name: "Liên hệ", id: "#contact" },
       ]}
       brandName="Kennal Beach"
     />
@@ -61,9 +46,7 @@ export default function LandingPage() {
       description="Giữa lòng THIÊN NHIÊN, nơi bãi biển cạn an toàn tuyệt đối và view biển 100% đón chờ kỳ nghỉ của bạn tại Phú Yên."
       buttons={[
         {
-          text: "Đặt phòng ngay",
-          href: "#contact",
-        },
+          text: "Đặt phòng ngay",          href: "#contact"},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/beach-seen-from-wooden-construction-with-roof_181624-19102.jpg"
       imageAlt="luxury beach resort exterior"
@@ -78,17 +61,11 @@ export default function LandingPage() {
       description="Chúng tôi cung cấp không gian nghỉ dưỡng với view biển 100%, phòng ốc sạch đẹp và chất lượng hải sản được tuyển chọn kỹ lưỡng. An toàn, yên bình giữa lòng thiên nhiên."
       bulletPoints={[
         {
-          title: "View Biển 100%",
-          description: "Mỗi phòng đều có tầm nhìn thẳng ra bãi biển tuyệt đẹp.",
-        },
+          title: "View Biển 100%",          description: "Mỗi phòng đều có tầm nhìn thẳng ra bãi biển tuyệt đẹp."},
         {
-          title: "Bãi biển an toàn",
-          description: "Bãi biển cạn, cực kỳ an toàn cho cả gia đình và trẻ nhỏ.",
-        },
+          title: "Bãi biển an toàn",          description: "Bãi biển cạn, cực kỳ an toàn cho cả gia đình và trẻ nhỏ."},
         {
-          title: "Hải sản tươi ngon",
-          description: "Thực đơn hải sản được chủ tuyển chọn kỹ mỗi ngày.",
-        },
+          title: "Hải sản tươi ngon",          description: "Thực đơn hải sản được chủ tuyển chọn kỹ mỗi ngày."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/panoramic-sauna-view-organic-wooden-columns-resort-style-wellness_169016-68883.jpg"
       mediaAnimation="slide-up"
@@ -103,18 +80,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       negativeCard={{
         items: [
-          "Không ồn ào",
-          "Không khói bụi",
-          "Không lo âu",
-        ],
+          "Không ồn ào",          "Không khói bụi",          "Không lo âu"],
       }}
       positiveCard={{
         items: [
-          "Wi-Fi miễn phí",
-          "Bể bơi ngoài trời",
-          "Đỗ xe miễn phí",
-          "Bữa sáng miễn phí",
-        ],
+          "Wi-Fi miễn phí",          "Bể bơi ngoài trời",          "Đỗ xe miễn phí",          "Bữa sáng miễn phí"],
       }}
       title="Tiện ích đẳng cấp"
       description="Tận hưởng mọi dịch vụ nghỉ dưỡng cao cấp tại Kennal Beach."
@@ -126,35 +96,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          name: "Nguyễn Văn A",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-enjoying-her-summer-holidays_1140-52.jpg",
-          imageAlt: "portrait of happy customer",
-        },
+          id: "1",          name: "Nguyễn Văn A",          imageSrc: "http://img.b2bpic.net/free-photo/smiling-woman-enjoying-her-summer-holidays_1140-52.jpg",          imageAlt: "portrait of happy customer"},
         {
-          id: "2",
-          name: "Trần Thị B",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-fat-tourist-traveling_23-2151742642.jpg",
-          imageAlt: "portrait of satisfied traveler",
-        },
+          id: "2",          name: "Trần Thị B",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-fat-tourist-traveling_23-2151742642.jpg",          imageAlt: "portrait of satisfied traveler"},
         {
-          id: "3",
-          name: "Lê Văn C",
-          imageSrc: "http://img.b2bpic.net/free-photo/extreme-sports-healthy-lifestyle-concept-close-up-view-happy-smiling-young-bearded-surfer-carrying-surfboard-his-head-his-way-ocean_273609-1543.jpg",
-          imageAlt: "smiling vacationer portrait",
-        },
+          id: "3",          name: "Lê Văn C",          imageSrc: "http://img.b2bpic.net/free-photo/extreme-sports-healthy-lifestyle-concept-close-up-view-happy-smiling-young-bearded-surfer-carrying-surfboard-his-head-his-way-ocean_273609-1543.jpg",          imageAlt: "smiling vacationer portrait"},
         {
-          id: "4",
-          name: "Phạm Văn D",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-having-video-call-her-tablet-while-being-vacation_23-2149092787.jpg",
-          imageAlt: "smiling happy guest portrait",
-        },
+          id: "4",          name: "Phạm Văn D",          imageSrc: "http://img.b2bpic.net/free-photo/woman-having-video-call-her-tablet-while-being-vacation_23-2149092787.jpg",          imageAlt: "smiling happy guest portrait"},
         {
-          id: "5",
-          name: "Đỗ Thị E",
-          imageSrc: "http://img.b2bpic.net/free-photo/youth-modern-sport-activities-active-recreation-attractive-bearded-guy-posing-with-his-board-against-landscape-wild-beach-calm-waves-blue-sea-water-looking-happy_273609-1550.jpg",
-          imageAlt: "portrait of smiling tourist",
-        },
+          id: "5",          name: "Đỗ Thị E",          imageSrc: "http://img.b2bpic.net/free-photo/youth-modern-sport-activities-active-recreation-attractive-bearded-guy-posing-with-his-board-against-landscape-wild-beach-calm-waves-blue-sea-water-looking-happy_273609-1550.jpg",          imageAlt: "portrait of smiling tourist"},
       ]}
       cardTitle="Đánh giá từ khách hàng"
       cardTag="4.8/5"
@@ -167,14 +117,7 @@ export default function LandingPage() {
       textboxLayout="default"
       useInvertedBackground={false}
       names={[
-        "Booking.com",
-        "Agoda",
-        "Trip.com",
-        "Traveloka",
-        "Skyscanner",
-        "Google Maps",
-        "VnExpress",
-      ]}
+        "Booking.com",        "Agoda",        "Trip.com",        "Traveloka",        "Skyscanner",        "Google Maps",        "VnExpress"]}
       title="Được đối tác tin tưởng"
       description="Đặt phòng của chúng tôi qua các nền tảng du lịch uy tín hàng đầu."
     />
@@ -186,22 +129,14 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",
-          title: "Giờ nhận và trả phòng?",
-          content: "Giờ nhận phòng là 14:00 và trả phòng là 12:00 hàng ngày.",
-        },
+          id: "1",          title: "Giờ nhận và trả phòng?",          content: "Giờ nhận phòng là 14:00 và trả phòng là 12:00 hàng ngày."},
         {
-          id: "2",
-          title: "Có bao gồm bữa sáng không?",
-          content: "Có, chúng tôi phục vụ bữa sáng miễn phí cho mọi khách lưu trú.",
-        },
+          id: "2",          title: "Có bao gồm bữa sáng không?",          content: "Có, chúng tôi phục vụ bữa sáng miễn phí cho mọi khách lưu trú."},
         {
-          id: "3",
-          title: "Có chỗ đỗ xe không?",
-          content: "Khu nghỉ dưỡng có bãi đỗ xe miễn phí và rộng rãi cho khách.",
-        },
+          id: "3",          title: "Có chỗ đỗ xe không?",          content: "Khu nghỉ dưỡng có bãi đỗ xe miễn phí và rộng rãi cho khách."},
       ]}
       title="Câu hỏi thường gặp"
+      description="Tìm hiểu thêm về các dịch vụ và chính sách của chúng tôi."
       faqsAnimation="slide-up"
     />
   </div>
@@ -210,16 +145,13 @@ export default function LandingPage() {
       <ContactCTA
       useInvertedBackground={false}
       background={{
-        variant: "plain",
-      }}
+        variant: "plain"}}
       tag="Liên hệ đặt phòng"
       title="Sẵn sàng cho kỳ nghỉ của bạn?"
       description="Liên hệ ngay để nhận ưu đãi tốt nhất qua hotline: +84 769 222 229."
       buttons={[
         {
-          text: "Gọi ngay",
-          href: "tel:+84769222229",
-        },
+          text: "Gọi ngay",          href: "tel:+84769222229"},
       ]}
     />
   </div>
@@ -230,29 +162,19 @@ export default function LandingPage() {
       logoText="Kennal Beach"
       columns={[
         {
-          title: "Thông tin",
-          items: [
+          title: "Thông tin",          items: [
             {
-              label: "Về chúng tôi",
-              href: "#about",
-            },
+              label: "Về chúng tôi",              href: "#about"},
             {
-              label: "Tiện nghi",
-              href: "#features",
-            },
+              label: "Tiện nghi",              href: "#features"},
           ],
         },
         {
-          title: "Liên hệ",
-          items: [
+          title: "Liên hệ",          items: [
             {
-              label: "Hotline",
-              href: "tel:+84769222229",
-            },
+              label: "Hotline",              href: "tel:+84769222229"},
             {
-              label: "Địa chỉ",
-              href: "#contact",
-            },
+              label: "Địa chỉ",              href: "#contact"},
           ],
         },
       ]}
