@@ -2,10 +2,10 @@
 
 import { ThemeProvider } from "@/providers/themeProvider/ThemeProvider";
 import ReactLenis from "lenis/react";
-import ContactCTA from '@/components/sections/contact/ContactCTA';
-import FaqDouble from '@/components/sections/faq/FaqDouble';
+import ContactSplitForm from '@/components/sections/contact/ContactSplitForm';
+import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import FeatureCardSixteen from '@/components/sections/feature/FeatureCardSixteen';
-import FooterMedia from '@/components/sections/footer/FooterMedia';
+import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
 import HeroLogo from '@/components/sections/hero/HeroLogo';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SocialProofOne from '@/components/sections/socialProof/SocialProofOne';
@@ -124,9 +124,9 @@ export default function LandingPage() {
   </div>
 
   <div id="faq" data-section="faq">
-      <FaqDouble
-      textboxLayout="default"
-      useInvertedBackground={false}
+      <FaqSplitMedia
+      textboxLayout="split"
+      useInvertedBackground={true}
       faqs={[
         {
           id: "1",          title: "Giờ nhận và trả phòng?",          content: "Giờ nhận phòng là 14:00 và trả phòng là 12:00 hàng ngày."},
@@ -138,47 +138,31 @@ export default function LandingPage() {
       title="Câu hỏi thường gặp"
       description="Tìm hiểu thêm về các dịch vụ và chính sách của chúng tôi."
       faqsAnimation="slide-up"
+      imageSrc="http://img.b2bpic.net/free-photo/luxury-resort-swimming-pool-sunrise_181624-19102.jpg"
     />
   </div>
 
   <div id="contact" data-section="contact">
-      <ContactCTA
-      useInvertedBackground={false}
-      background={{
-        variant: "plain"}}
-      tag="Liên hệ đặt phòng"
+      <ContactSplitForm
       title="Sẵn sàng cho kỳ nghỉ của bạn?"
-      description="Liên hệ ngay để nhận ưu đãi tốt nhất qua hotline: +84 769 222 229."
-      buttons={[
-        {
-          text: "Gọi ngay",          href: "tel:+84769222229"},
+      description="Liên hệ ngay để nhận ưu đãi tốt nhất và tư vấn tận tình."
+      inputs={[
+        { name: "name", type: "text", placeholder: "Họ và tên" },
+        { name: "email", type: "email", placeholder: "Email của bạn" },
       ]}
+      textarea={{ name: "message", placeholder: "Yêu cầu đặt phòng", rows: 4 }}
+      useInvertedBackground={false}
+      imageSrc="http://img.b2bpic.net/free-photo/view-luxurious-resort-with-sea-view_23-2148762580.jpg"
     />
   </div>
 
   <div id="footer" data-section="footer">
-      <FooterMedia
-      imageSrc="http://img.b2bpic.net/free-vector/labels-collection-hotel-business_23-2150253094.jpg"
+      <FooterLogoEmphasis
       logoText="Kennal Beach"
       columns={[
-        {
-          title: "Thông tin",          items: [
-            {
-              label: "Về chúng tôi",              href: "#about"},
-            {
-              label: "Tiện nghi",              href: "#features"},
-          ],
-        },
-        {
-          title: "Liên hệ",          items: [
-            {
-              label: "Hotline",              href: "tel:+84769222229"},
-            {
-              label: "Địa chỉ",              href: "#contact"},
-          ],
-        },
+        { items: [{ label: "Về chúng tôi", href: "#about" }, { label: "Tiện nghi", href: "#features" }] },
+        { items: [{ label: "Hotline: +84 769 222 229", href: "tel:+84769222229" }, { label: "Liên hệ ngay", href: "#contact" }] }
       ]}
-      imageAlt="minimal resort logo design"
     />
   </div>
       </ReactLenis>
